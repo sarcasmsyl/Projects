@@ -1,0 +1,103 @@
+/* General styling */
+
+QWidget {
+    font-family: "Segoe UI";
+    font-size: 10pt;
+    color: $text;
+}
+
+QMainWindow {
+    background-color: $background;
+}
+
+/* Toolbar */
+
+QToolBar {
+    background-color: $background;
+    border: none;
+    border-bottom: none;
+    spacing: 6px;
+    padding: 6px;
+}
+
+QToolBar::separator {
+    background-color: $border;
+    width: 1px;
+    margin: 4px 6px;
+}
+
+/* Buttons */
+
+QToolButton,
+QPushButton {
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: 6px;
+    padding: 5px 10px;
+    min-height: 22px;
+}
+
+QToolButton:hover,
+QPushButton:hover {
+    background-color: $hover;
+    border-color: $accent;
+}
+
+QToolButton:pressed,
+QPushButton:pressed {
+    background-color: $pressed;
+}
+
+QToolButton:checked,
+QPushButton:checked {
+    background-color: $selected;
+    border-color: $accent;
+}
+
+QToolButton:disabled,
+QPushButton:disabled {
+    background-color: $disabled;
+    color: $muted;
+}
+
+/* Dock Panels */
+
+QDockWidget {
+    background-color: $background;
+    color: $text;
+    border: 1px solid $border;
+}
+
+QDockWidget::title {
+    background-color: $surface;
+    border-bottom: 1px solid $border;
+    padding: 6px;
+}
+
+/* Scene Objects List */
+
+QListWidget {
+    background-color: $background;
+    color: $text;
+    border: none;
+    selection-background-color: $selected;
+    selection-color: $text;
+}
+
+QListWidget::item {
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+QListWidget::item:hover {
+    background-color: $hover;
+    border-color: $accent;
+}
+
+QListWidget::item:selected {
+    background-color: $selected;
+    border-color: $accent;
+    color: $text;
+}
